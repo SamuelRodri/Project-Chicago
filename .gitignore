@@ -1,0 +1,29 @@
+# Visual Studio
+.vs/
+.vscode/
+*.sln
+*.VC.db
+*.VC.opendb
+
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Build files
+Build/*
+
+# Logs
+*.log
+
+# User specific files
+*.suo
+*.user
+*.userprefs
+
+# Rider
+.idea/
+
+# Mac/Linux
+.DS_Store
